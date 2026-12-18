@@ -1,0 +1,300 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Flexible home-based Christmas decoration hand-finishing and gift packaging opportunities in the UK.">
+  <meta name="theme-color" content="#173b32">
+  <title>Home-Based Craft Work | Christmas Decorations & Gift Packaging</title>
+  <style>
+    :root {
+      --green: #173b32;
+      --green-2: #285747;
+      --cream: #fbf8f0;
+      --gold: #c89b50;
+      --ink: #24312c;
+      --muted: #65736c;
+      --white: #fff;
+      --line: #e8e4d9;
+      --shadow: 0 18px 50px rgba(24, 53, 43, .10);
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      color: var(--ink);
+      background: var(--cream);
+      font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      line-height: 1.6;
+    }
+    a { color: inherit; }
+    .topbar {
+      padding: 13px 5vw;
+      background: var(--green);
+      color: #f8f4e9;
+      text-align: center;
+      font-size: .9rem;
+      letter-spacing: .02em;
+    }
+    .topbar strong { color: #f2d49b; }
+    .wrap { width: min(1120px, 90%); margin: 0 auto; }
+    header { padding: 24px 0; }
+    .brand {
+      display: inline-flex; align-items: center; gap: 10px;
+      color: var(--green); font-weight: 800; letter-spacing: .02em;
+    }
+    .brand-mark {
+      display: grid; place-items: center; width: 38px; height: 38px;
+      border-radius: 12px; color: var(--white); background: var(--green);
+      font-size: 1.2rem;
+    }
+    .hero {
+      position: relative; overflow: hidden; border-radius: 28px;
+      padding: clamp(36px, 7vw, 82px);
+      color: var(--white);
+      background:
+        radial-gradient(circle at 85% 15%, rgba(226, 190, 125, .25), transparent 28%),
+        linear-gradient(120deg, rgba(17, 48, 39, .98), rgba(39, 87, 69, .94));
+      box-shadow: var(--shadow);
+    }
+    .eyebrow {
+      display: inline-block; margin-bottom: 18px; padding: 7px 13px;
+      border: 1px solid rgba(255,255,255,.28); border-radius: 999px;
+      color: #f4d9a7; font-size: .82rem; font-weight: 700; letter-spacing: .09em;
+      text-transform: uppercase;
+    }
+    h1 {
+      max-width: 760px; margin: 0 0 20px;
+      font-size: clamp(2.35rem, 6vw, 4.7rem); line-height: 1.04;
+      letter-spacing: -.045em;
+    }
+    .hero p { max-width: 660px; margin: 0; color: #e8eee9; font-size: 1.12rem; }
+    .hero-actions { display: flex; flex-wrap: wrap; gap: 13px; margin-top: 30px; }
+    .btn {
+      display: inline-flex; justify-content: center; align-items: center; gap: 9px;
+      min-height: 50px; padding: 13px 21px; border-radius: 999px;
+      font-weight: 750; text-decoration: none; transition: transform .18s, background .18s;
+    }
+    .btn:hover { transform: translateY(-2px); }
+    .btn-primary { color: var(--green); background: #f2d49b; }
+    .btn-secondary { color: var(--white); border: 1px solid rgba(255,255,255,.45); }
+    .pay-strip {
+      display: grid; grid-template-columns: repeat(3, 1fr); gap: 1px;
+      margin: 22px 0 0; overflow: hidden; border: 1px solid var(--line);
+      border-radius: 18px; background: var(--line);
+    }
+    .pay-item { padding: 22px; background: var(--white); text-align: center; }
+    .pay-item strong { display: block; color: var(--green); font-size: clamp(1.2rem, 2.8vw, 1.75rem); }
+    .pay-item span { color: var(--muted); font-size: .9rem; }
+    section { padding: 74px 0 0; }
+    .section-head { max-width: 680px; margin-bottom: 28px; }
+    .section-head .kicker { color: var(--green-2); font-size: .8rem; font-weight: 800; letter-spacing: .12em; text-transform: uppercase; }
+    h2 { margin: 7px 0 10px; color: var(--green); font-size: clamp(1.8rem, 4vw, 2.7rem); line-height: 1.15; letter-spacing: -.03em; }
+    .section-head p { margin: 0; color: var(--muted); }
+    .cards { display: grid; grid-template-columns: repeat(2, 1fr); gap: 18px; }
+    .card {
+      padding: 27px; border: 1px solid var(--line); border-radius: 20px;
+      background: var(--white); box-shadow: 0 8px 28px rgba(24,53,43,.04);
+    }
+    .card-icon {
+      display: grid; place-items: center; width: 48px; height: 48px;
+      margin-bottom: 17px; border-radius: 15px; background: #f4eddd; font-size: 1.45rem;
+    }
+    .card h3 { margin: 0 0 8px; color: var(--green); font-size: 1.2rem; }
+    .card p { margin: 0; color: var(--muted); }
+    .steps {
+      display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; counter-reset: step;
+    }
+    .step {
+      padding: 24px; border-radius: 18px; background: #f1eee5;
+    }
+    .step::before {
+      counter-increment: step; content: "0" counter(step);
+      display: block; margin-bottom: 13px; color: var(--gold); font-weight: 900; font-size: 1.25rem;
+    }
+    .step h3 { margin: 0 0 7px; color: var(--green); }
+    .step p { margin: 0; color: var(--muted); font-size: .95rem; }
+    .notice {
+      margin-top: 20px; padding: 17px 19px; border-left: 4px solid var(--gold);
+      border-radius: 0 12px 12px 0; background: #fffaf0; color: #5e594e; font-size: .92rem;
+    }
+    .cta {
+      display: flex; justify-content: space-between; align-items: center; gap: 24px;
+      margin: 76px 0 0; padding: clamp(28px, 5vw, 48px);
+      border-radius: 24px; color: var(--white); background: var(--green);
+    }
+    .cta h2 { margin-top: 0; color: var(--white); }
+    .cta p { margin: 0; color: #dce8e0; }
+    footer { padding: 32px 0 42px; color: var(--muted); font-size: .85rem; }
+    footer .footer-inner { display: flex; justify-content: space-between; gap: 18px; flex-wrap: wrap; border-top: 1px solid var(--line); padding-top: 22px; }
+    @media (max-width: 700px) {
+      .pay-strip, .cards, .steps { grid-template-columns: 1fr; }
+      .cta { align-items: flex-start; flex-direction: column; }
+      .hero { border-radius: 20px; }
+    }
+  </style>
+</head>
+<body>
+  <div class="topbar">Flexible home-based craft opportunities <strong>· UK</strong></div>
+
+  <div class="wrap">
+    <header>
+      <div class="brand"><span class="brand-mark">✦</span><span>HANDMADE PROJECTS</span></div>
+    </header>
+
+    <main>
+      <section class="hero" aria-labelledby="hero-title">
+        <span class="eyebrow">Home-based · Flexible arrangements</span>
+        <h1 id="hero-title">Make the season by hand.</h1>
+        <p>
+          We are inviting reliable people to help with Christmas decoration
+          assembly, finishing and gift packaging. Simple tasks, clear instructions
+          and flexible working arrangements.
+        </p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="https://wa.me/447576206657" target="_blank" rel="noopener noreferrer">
+            Message us on WhatsApp <span aria-hidden="true">↗</span>
+          </a>
+          <a class="btn btn-secondary" href="#work">Explore the tasks</a>
+        </div>
+      </section>
+
+      <div class="pay-strip" aria-label="Work and payment details">
+        <div class="pay-item">
+          <strong>£13.50–£30</strong>
+          <span>Indicative hourly rate</span>
+        </div>
+        <div class="pay-item">
+          <strong>Daily</strong>
+          <span>Payment for approved completed work</span>
+        </div>
+        <div class="pay-item">
+          <strong>Flexible</strong>
+          <span>Work from home, subject to task arrangements</span>
+        </div>
+      </div>
+
+      <section id="work">
+        <div class="section-head">
+          <span class="kicker">The opportunities</span>
+          <h2>What you could help with</h2>
+          <p>Tasks are practical and hands-on. Instructions and the agreed requirements will be provided before you begin.</p>
+        </div>
+        <div class="cards">
+          <article class="card">
+            <div class="card-icon" aria-hidden="true">🎄</div>
+            <h3>Christmas Decoration Assembly</h3>
+            <p>Assemble and finish seasonal decorations, attach ribbons or small details, and check each item against the instructions.</p>
+          </article>
+          <article class="card">
+            <div class="card-icon" aria-hidden="true">🎁</div>
+            <h3>Gift Wrapping & Packaging</h3>
+            <p>Fold, wrap, prepare gift packaging and check finished items so they are neat and ready for dispatch.</p>
+          </article>
+        </div>
+      </section>
+
+      <section>
+        <div class="section-head">
+          <span class="kicker">How it works</span>
+          <h2>A straightforward process</h2>
+          <p>You'll be given the task details and payment terms before deciding whether to take on the work.</p>
+        </div>
+        <div class="steps">
+          <article class="step">
+            <h3>Ask for details</h3>
+            <p>Message us to request the task description, requirements and availability.</p>
+          </article>
+          <article class="step">
+            <h3>Review the terms</h3>
+            <p>Confirm the rate, how completed work is assessed, materials arrangements and payment schedule in writing.</p>
+          </article>
+          <article class="step">
+            <h3>Complete the task</h3>
+            <p>Follow the instructions and submit the finished work for the agreed quality check.</p>
+          </article>
+        </div>
+        <div class="notice">
+          <strong>Pay information:</strong> The advertised range is £13.50–£30 per hour, depending on the task and agreed work progress.
+          The actual rate and calculation method must be confirmed before work starts. Daily payment applies to completed work that
+          meets the agreed requirements. Any worker's pay must comply with applicable UK minimum-wage rules.
+        </div>
+      </section>
+
+      <section class="cta" id="contact">
+        <div>
+          <h2>Interested in finding out more?</h2>
+          <p>Send a WhatsApp message and ask for the full task details and payment terms.</p>
+        </div>
+        <a class="btn btn-primary" href="https://wa.me/447576206657" target="_blank" rel="noopener noreferrer">
+          WhatsApp: 447576206657 <span aria-hidden="true">↗</span>
+        </a>
+      </section>
+    </main>
+
+    <footer>
+      <div class="footer-inner">
+        <span>© <span id="year"></span> Handmade Projects</span>
+        
+      </div>
+    </footer>
+  </div>
+
+  <script>
+    document.getElementById("year").textContent = new Date().getFullYear();
+  </script>
+
+  <a class="floating-whatsapp"
+     href="https://wa.me/447576206657"
+     target="_blank"
+     rel="noopener noreferrer"
+     aria-label="Speak to an agent on WhatsApp">
+    <span class="floating-icon" aria-hidden="true">✆</span>
+    <span>Speak to an Agent</span>
+  </a>
+
+  <style>
+    .floating-whatsapp {
+      position: fixed;
+      right: 22px;
+      bottom: 24px;
+      z-index: 9999;
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      padding: 14px 21px;
+      border-radius: 999px;
+      color: #fff;
+      background: #20a965;
+      box-shadow: 0 8px 24px rgba(0, 0, 0, .22);
+      font-size: 15px;
+      font-weight: 800;
+      text-decoration: none;
+      transition: transform .2s ease, box-shadow .2s ease;
+    }
+    .floating-whatsapp:hover {
+      transform: translateY(-3px);
+      box-shadow: 0 12px 28px rgba(0, 0, 0, .26);
+    }
+    .floating-icon {
+      display: grid;
+      place-items: center;
+      width: 25px;
+      height: 25px;
+      border: 2px solid rgba(255,255,255,.9);
+      border-radius: 50%;
+      font-size: 17px;
+      line-height: 1;
+    }
+    @media (max-width: 480px) {
+      .floating-whatsapp {
+        right: 14px;
+        bottom: 16px;
+        padding: 12px 17px;
+        font-size: 14px;
+      }
+    }
+  </style>
+
+</body>
+</html>
